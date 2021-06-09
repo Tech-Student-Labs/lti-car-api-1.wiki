@@ -58,6 +58,11 @@ As Mary
 I want to see a message that tells me why a car is not valid
 so that I know why my submission is being rejected.
 
+        ACCEPTANCE CRITERIA:
+            GIVEN the system is running
+            WHEN submitting a vehicle that is invalid
+            THEN an error message with indicate why it is invalid and status code 406 should be returned
+
 #6
 As Todd
 I want to be able to see information about the company I am submitting the car information to
